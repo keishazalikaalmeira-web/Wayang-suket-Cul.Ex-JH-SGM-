@@ -1,0 +1,6 @@
+{
+  "name": "Wayang Suket Archive — Cul.Ex Pentingsari",
+  "description": "An interactive cultural exhibition and virtual grass puppet weaving studio exploring Wayang Suket heritage from Pentingsari Village, Yogyakarta, by Sekolah Global Mandiri Jakarta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
